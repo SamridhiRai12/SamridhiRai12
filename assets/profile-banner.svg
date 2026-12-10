@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="420" viewBox="0 0 1500 420">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11172d"/><stop offset=".55" stop-color="#292653"/><stop offset="1" stop-color="#171b35"/></linearGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#c9b7ff"/><stop offset="1" stop-color="#8aa7ff"/></linearGradient>
+  <linearGradient id="mount" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#59628f" stop-opacity=".75"/><stop offset="1" stop-color="#252b4b" stop-opacity=".2"/></linearGradient>
+</defs>
+<rect width="1500" height="420" rx="28" fill="url(#bg)"/>
+<circle cx="1180" cy="60" r="170" fill="#9c8bff" opacity=".09"/>
+<circle cx="1340" cy="300" r="240" fill="#6f8cff" opacity=".08"/>
+<path d="M0 315 L170 190 280 275 440 135 610 300 780 175 930 290 1110 160 1280 285 1410 200 1500 250 V420 H0Z" fill="url(#mount)" opacity=".85"/>
+<path d="M0 350 L190 265 340 335 520 220 710 350 900 250 1080 345 1260 230 1500 350 V420 H0Z" fill="#10172e" opacity=".7"/>
+<path d="M75 90 H310" stroke="#b8a8ff" stroke-width="3" opacity=".75"/>
+<text x="78" y="205" fill="#f5f2ff" font-family="Georgia,serif" font-size="86" font-style="italic">Samridhi Rai</text>
+<text x="84" y="270" fill="#d8d6f4" font-family="Arial,sans-serif" font-size="28" letter-spacing="3">FINANCE  /  BUSINESS ANALYTICS  /  STRATEGY</text>
+<path d="M1040 100 V315" stroke="url(#glow)" stroke-width="3" opacity=".8"/>
+<text x="1090" y="160" fill="#c6b9ff" font-family="Arial,sans-serif" font-size="22" letter-spacing="4">FOCUS</text>
+<text x="1090" y="215" fill="#fff" font-family="Arial,sans-serif" font-size="31">Turning data</text>
+<text x="1090" y="258" fill="#fff" font-family="Arial,sans-serif" font-size="31">into insight.</text>
+<text x="1090" y="310" fill="#c9c8df" font-family="Arial,sans-serif" font-size="19">PGDM · Financial Management</text>
+</svg>
