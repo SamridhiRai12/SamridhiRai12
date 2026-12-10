@@ -9,7 +9,11 @@ Finance &nbsp;·&nbsp; Business Analytics &nbsp;·&nbsp; Corporate Finance
 
 ### ✦ FEATURED PROJECTS
 
-[**BRITANNIA FINANCIAL DASHBOARD**](https://github.com/SamridhiRai12/Britannia_dashboard) &nbsp; · &nbsp; [**boAt STRATEGIC ANALYSIS**](https://github.com/SamridhiRai12/boat-strategic-analysis) &nbsp; · &nbsp; [**SAFE STAY MATCH**](https://github.com/SamridhiRai12/safe-stay-match)
+**[BRITANNIA FINANCIAL DASHBOARD](https://github.com/SamridhiRai12/Britannia_dashboard)**
+
+**[boAt STRATEGIC ANALYSIS](https://github.com/SamridhiRai12/boat-strategic-analysis)**
+
+**[SAFE STAY MATCH](https://github.com/SamridhiRai12/safe-stay-match)**
 </div>
 
 ---
