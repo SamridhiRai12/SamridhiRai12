@@ -43,15 +43,23 @@ An interactive five-year financial dashboard analysing Britannia Industries usin
 - Financial ratios, year comparisons and data exports
 - Built with Python, Streamlit, Pandas and Plotly
 
-🔗 [View project repository](https://github.com/SamridhiRai12/Britannia_dashboard)
+🔗 [View project repository](https://github.com/SamridhiRai12/Britannia_dashboard)  
+🌐 [View live dashboard](https://britanniadashboard-3amnychma8aokvq2e9uxjb.streamlit.app/)
 
 ### 2. boAt – Strategic Analysis
-A business strategy project exploring counterfeit products and competitive pricing challenges, with a focus on brand protection and market positioning.
+An academic capstone project exploring how boAt can protect its audio market share and profitability against competitive price erosion and unauthorised grey-market counterfeits. The work uses an evidence-led approach to frame AI-assisted pricing, counterfeit and category-performance intelligence.
 
-🔗 [View project repository](https://github.com/SamridhiRai12/boat-strategic-analysis)
+🔗 [View project repository](https://github.com/SamridhiRai12/boat-strategic-analysis)  
+🤖 [Explore Boat Bot](https://chatgpt.com/g/g-p-6a8d7002bdc4819189d0a662bee8fa77-boat-bot/project)
 
-### 3. Safe Stay Match
-A chatbot concept designed to help students find suitable accommodation options.
+### 3. Safe Stay Match – AI Accommodation Assistant
+A Gemini Gem concept designed to help **students, parents and working professionals** find suitable accommodation based on their **budget or preferred price range**. It is intended to make the accommodation search easier by guiding users toward options that fit their affordability needs.
+
+- Designed around the needs of students, parents and working professionals
+- Uses the user's price range as a key input for accommodation matching
+- Focuses on making accommodation discovery more accessible and budget-aware
+
+🔗 [Explore Safe Stay Match on Gemini](https://gemini.google.com/gem/1XYN2I5E3tKa7ZMAKeId6UST3YI9v2uTB?usp=sharing)
 
 ### 4. Banking & Financial Research
 Academic work involving bank performance indicators, financial ratios, green finance and corporate finance research.
