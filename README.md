@@ -1,54 +1,101 @@
-# Hi, I'm Samridhi Rai 👋
+<div align="center">
 
-### PGDM – Financial Management | Finance & Business Analytics
+# Samridhi Rai
 
-I am a postgraduate management student at **Fortune Institute of International Business (FIIB), New Delhi**, with an academic focus on financial management, corporate finance, financial analysis and business research.
+### PGDM · Financial Management
 
-I enjoy turning financial and business data into clear insights, practical recommendations and interactive dashboards.
+**Finance × Business Analytics × AI**
 
----
+*Turning business data into clear insights and practical decisions.*
 
-## About Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-526B5D?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samridhirai)
+[![GitHub](https://img.shields.io/badge/GitHub-Explore-343A35?style=flat-square&logo=github&logoColor=white)](https://github.com/SamridhiRai12)
+[![Email](https://img.shields.io/badge/Email-Contact-A68B65?style=flat-square&logo=gmail&logoColor=white)](mailto:28-samridhi.rai@fiib.edu.in)
 
-- 🎓 Pursuing **PGDM in Financial Management** at FIIB, New Delhi
-- 📊 Interested in **Financial Analysis, Corporate Finance, Banking & Credit Analysis**
-- 💡 Exploring the intersection of **finance, data analytics and AI**
-- 📈 Building projects involving financial modelling, company analysis, research and dashboards
-- 🌱 Currently strengthening my skills in Python, Excel and data visualisation
-
-## Skills & Tools
-
-**Finance & Business:** Financial statement analysis · Financial ratios · Capital structure · Cost of capital · Corporate finance research · Business analysis
-
-**Data & Technology:** Microsoft Excel · Python · Streamlit · Pandas · Plotly · Git · GitHub
+</div>
 
 ---
 
-## Featured Projects
+## A little about me
 
-A selection of my academic work across financial analytics, business strategy and AI-based problem solving.
+I am pursuing a **PGDM in Financial Management** at **Fortune Institute of International Business (FIIB), New Delhi**. I enjoy exploring how financial analysis, business research and technology can come together to solve practical problems.
 
-| Project | Focus | Explore |
-|---|---|---|
-| **Britannia Industries – Financial Dashboard** | Five-year financial analysis, profitability, liquidity, solvency, balance sheet, cash flow and interactive visualisation. Built with Python, Streamlit, Pandas and Plotly. | [Repository](https://github.com/SamridhiRai12/Britannia_dashboard) · [Live Dashboard](https://britanniadashboard-3amnychma8aokvq2e9uxjb.streamlit.app/) |
-| **boAt – Strategic Analysis & Boat Bot** | Capstone on protecting audio market share and profitability from price erosion and grey-market counterfeits. Explores AI-assisted pricing, counterfeit and category-performance intelligence. | [Repository](https://github.com/SamridhiRai12/boat-strategic-analysis) · [Boat Bot](https://chatgpt.com/g/g-p-6a8d7002bdc4819189d0a662bee8fa77-boat-bot/project) |
-| **Safe Stay Match – AI Accommodation Assistant** | Gemini Gem concept that helps students, parents and working professionals discover accommodation options based on their preferred budget or price range. | [Project README](https://github.com/SamridhiRai12/safe-stay-match) · [Open Gemini Gem](https://gemini.google.com/gem/1XYN2I5E3tKa7ZMAKeId6UST3YI9v2uTB?usp=sharing) |
+- **Currently learning:** Python, Excel and data visualisation
+- **Interested in:** Financial analysis, corporate finance, banking and credit analysis
+- **Building:** Financial dashboards, company analysis and AI-assisted business projects
 
-## Areas of Interest
+## Toolkit
 
-- Financial Modelling & Valuation
-- Equity and Credit Research
-- Banking & Financial Services
-- Corporate Finance
-- Business Analytics
-- AI Applications in Finance
+| Finance & business | Data & technology |
+|---|---|
+| Financial statement analysis | Microsoft Excel |
+| Financial ratios & capital structure | Python |
+| Cost of capital & corporate finance | Pandas |
+| Business and industry research | Streamlit · Plotly |
+| Banking & credit analysis | Git · GitHub |
 
-## Connect With Me
+## Selected work
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/samridhirai)
-- 📧 [Email](mailto:28-samridhi.rai@fiib.edu.in)
-- 🐙 [GitHub](https://github.com/SamridhiRai12)
+A few projects that reflect my interests across finance, strategy and applied AI.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01 · Financial analytics
+
+**Britannia Industries — Financial Dashboard**
+
+A five-year interactive dashboard exploring financial performance, profitability, liquidity, solvency, balance sheet and cash flow.
+
+**Built with**  
+Python · Streamlit · Pandas · Plotly
+
+[View repository →](https://github.com/SamridhiRai12/Britannia_dashboard)
+
+[Open live dashboard ↗](https://britanniadashboard-3amnychma8aokvq2e9uxjb.streamlit.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### 02 · Business strategy & AI
+
+**boAt — Strategic Analysis & boAt Bot**
+
+An academic capstone exploring price erosion, grey-market counterfeits and AI-assisted decision support for the audio category.
+
+**Focus**  
+Research · Competitive analysis · AI-assisted workflows
+
+[View repository →](https://github.com/SamridhiRai12/boat-strategic-analysis)
+
+[Explore boAt Bot ↗](https://chatgpt.com/g/g-p-6a8d7002bdc4819189d0a662bee8fa77-boat-bot/project)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 03 · Applied AI
+
+**Safe Stay Match — AI Accommodation Assistant**
+
+A Gemini Gem concept that helps students, parents and working professionals explore accommodation options based on their preferred budget or price range.
+
+[View project →](https://github.com/SamridhiRai12/safe-stay-match) · [Try the Gemini Gem ↗](https://gemini.google.com/gem/1XYN2I5E3tKa7ZMAKeId6UST3YI9v2uTB?usp=sharing)
+
+</td>
+</tr>
+</table>
+
+## Areas I’m curious about
+
+Financial modelling & valuation · Equity and credit research · Banking & financial services · Corporate finance · Business analytics · AI applications in finance
 
 ---
 
-*Always learning, analysing and building.*
+<div align="center">
+
+*Learning with curiosity. Analysing with purpose. Building with intent.*
+
+</div>
