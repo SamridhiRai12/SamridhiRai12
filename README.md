@@ -6,6 +6,10 @@
 Finance &nbsp;·&nbsp; Business Analytics &nbsp;·&nbsp; Corporate Finance
 
 [LinkedIn](https://www.linkedin.com/in/samridhirai) &nbsp; • &nbsp; [Email](mailto:28-samridhi.rai@fiib.edu.in) &nbsp; • &nbsp; [Repositories](https://github.com/SamridhiRai12?tab=repositories)
+
+### ✦ FEATURED PROJECTS
+
+[**BRITANNIA FINANCIAL DASHBOARD**](https://github.com/SamridhiRai12/Britannia_dashboard) &nbsp; · &nbsp; [**boAt STRATEGIC ANALYSIS**](https://github.com/SamridhiRai12/boat-strategic-analysis) &nbsp; · &nbsp; [**SAFE STAY MATCH**](https://github.com/SamridhiRai12/safe-stay-match)
 </div>
 
 ---
