@@ -1,35 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="420" viewBox="0 0 1500 420">
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07132d"/><stop offset=".58" stop-color="#101d43"/><stop offset="1" stop-color="#17285a"/></linearGradient>
-  <linearGradient id="lav" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#c4c7ff"/><stop offset="1" stop-color="#858cf2"/></linearGradient>
-  <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#6e78d9" stop-opacity=".9"/><stop offset="1" stop-color="#aab4ff" stop-opacity=".1"/></linearGradient>
-  <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#9aa9e8" stroke-opacity=".08"/></pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11172d"/><stop offset=".55" stop-color="#292653"/><stop offset="1" stop-color="#171b35"/></linearGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#c9b7ff"/><stop offset="1" stop-color="#8aa7ff"/></linearGradient>
+  <linearGradient id="mount" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#59628f" stop-opacity=".75"/><stop offset="1" stop-color="#252b4b" stop-opacity=".2"/></linearGradient>
 </defs>
-<rect width="1500" height="420" rx="24" fill="url(#bg)"/>
-<rect width="1500" height="420" rx="24" fill="url(#grid)"/>
-<circle cx="1280" cy="120" r="260" fill="#818cf8" opacity=".08"/>
-<path d="M0 320 C220 390 410 395 640 350 S1020 280 1500 365 V420 H0Z" fill="url(#wave)" opacity=".55"/>
-<path d="M0 365 C260 430 500 405 760 360 S1200 310 1500 385" fill="none" stroke="#a6adff" stroke-opacity=".55" stroke-width="3"/>
-<path d="M74 78V342" stroke="#aeb5ff" stroke-width="4" stroke-linecap="round"/>
-<text x="124" y="184" fill="#f7f8ff" font-family="Georgia,serif" font-size="91" letter-spacing="-2">Samridhi Rai</text>
-<rect x="126" y="214" width="760" height="64" rx="32" fill="url(#lav)"/>
-<text x="160" y="256" fill="#101b3e" font-family="Arial,sans-serif" font-size="30" font-weight="700">▮  PGDM — Finance &amp; Business Analytics</text>
-<text x="128" y="326" fill="#edf0ff" font-family="Arial,sans-serif" font-size="27" font-style="italic">Analysing numbers, understanding businesses</text>
-<text x="128" y="363" fill="#edf0ff" font-family="Arial,sans-serif" font-size="27" font-style="italic">and solving real-world finance problems.</text>
-<g opacity=".95">
-<rect x="1015" y="242" width="55" height="116" rx="5" fill="#6476d8" opacity=".48"/>
-<rect x="1090" y="208" width="55" height="150" rx="5" fill="#7185e5" opacity=".55"/>
-<rect x="1165" y="165" width="55" height="193" rx="5" fill="#8192f2" opacity=".62"/>
-<rect x="1240" y="112" width="55" height="246" rx="5" fill="#9aa5ff" opacity=".72"/>
-<rect x="1315" y="76" width="55" height="282" rx="5" fill="#aeb7ff" opacity=".78"/>
-<path d="M960 275 L1050 250 L1130 220 L1210 180 L1290 135 L1380 70" fill="none" stroke="#eef0ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M1360 70 L1380 70 L1376 92" fill="none" stroke="#eef0ff" stroke-width="5" stroke-linecap="round"/>
-<g fill="#dfe3ff" stroke="#25366c" stroke-width="4"><circle cx="1050" cy="250" r="8"/><circle cx="1130" cy="220" r="8"/><circle cx="1210" cy="180" r="8"/><circle cx="1290" cy="135" r="8"/></g>
-<rect x="965" y="65" width="290" height="115" rx="18" fill="#111e47" stroke="#6576d0" stroke-opacity=".65" stroke-width="2"/>
-<circle cx="1025" cy="120" r="31" fill="none" stroke="#8895ef" stroke-width="15"/>
-<path d="M1025 89 A31 31 0 0 1 1053 134" fill="none" stroke="#d7d9ff" stroke-width="15"/>
-<rect x="1080" y="98" width="130" height="10" rx="5" fill="#6677cf" opacity=".7"/>
-<rect x="1080" y="120" width="95" height="10" rx="5" fill="#6677cf" opacity=".5"/>
-<rect x="1080" y="142" width="112" height="10" rx="5" fill="#6677cf" opacity=".35"/>
-</g>
+<rect width="1500" height="420" rx="28" fill="url(#bg)"/>
+<circle cx="1180" cy="60" r="170" fill="#9c8bff" opacity=".09"/>
+<circle cx="1340" cy="300" r="240" fill="#6f8cff" opacity=".08"/>
+<path d="M0 315 L170 190 280 275 440 135 610 300 780 175 930 290 1110 160 1280 285 1410 200 1500 250 V420 H0Z" fill="url(#mount)" opacity=".85"/>
+<path d="M0 350 L190 265 340 335 520 220 710 350 900 250 1080 345 1260 230 1500 350 V420 H0Z" fill="#10172e" opacity=".7"/>
+<path d="M75 90 H310" stroke="#b8a8ff" stroke-width="3" opacity=".75"/>
+<text x="78" y="205" fill="#f5f2ff" font-family="Georgia,serif" font-size="86" font-style="italic">Samridhi Rai</text>
+<text x="84" y="270" fill="#d8d6f4" font-family="Arial,sans-serif" font-size="28" letter-spacing="3">FINANCE  /  BUSINESS ANALYTICS  /  STRATEGY</text>
+<path d="M1040 100 V315" stroke="url(#glow)" stroke-width="3" opacity=".8"/>
+<text x="1090" y="160" fill="#c6b9ff" font-family="Arial,sans-serif" font-size="22" letter-spacing="4">FOCUS</text>
+<text x="1090" y="215" fill="#fff" font-family="Arial,sans-serif" font-size="31">Turning data</text>
+<text x="1090" y="258" fill="#fff" font-family="Arial,sans-serif" font-size="31">into insight.</text>
+<text x="1090" y="310" fill="#c9c8df" font-family="Arial,sans-serif" font-size="19">PGDM · Financial Management</text>
 </svg>
