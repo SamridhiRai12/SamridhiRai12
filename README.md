@@ -10,6 +10,14 @@ Finance &nbsp;·&nbsp; Business Analytics &nbsp;·&nbsp; Corporate Finance
 
 ---
 
+## Hello, I'm Samridhi 👋
+
+I'm a **PGDM student specialising in Financial Management at FIIB, New Delhi**, with a keen interest in understanding how businesses perform, make financial decisions and grow. I enjoy exploring company financials, researching business challenges and using data to turn complex information into insights that are clear and useful.
+
+My academic work brings together **finance, analytics and technology** — from analysing financial statements and capital structures to building interactive dashboards and exploring AI-supported business solutions. I'm continuously learning, experimenting with new tools and building projects that help me connect classroom concepts with real-world business questions.
+
+I'm particularly interested in opportunities to grow in **financial analysis, banking and credit analysis, and corporate finance**.
+
 ## What I work on
 
 I’m a finance student interested in how **financial analysis, data and technology** can help explain business performance and support better decisions. I build academic projects around company analysis, financial modelling, business research and dashboards.
