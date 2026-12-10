@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/SamridhiRai12/SamridhiRai12/main/assets/profile-banner.svg" width="100%" alt="Samridhi Rai — Finance, Business Analytics and Strategy"/>
+<img src="https://raw.githubusercontent.com/SamridhiRai12/SamridhiRai12/main/assets/profile-banner.svg?v=3" width="100%" alt="Samridhi Rai — Finance, Business Analytics and Strategy"/>
 
 **PGDM in Financial Management · FIIB, New Delhi**
 
