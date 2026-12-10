@@ -32,7 +32,7 @@ A selection of my academic work across financial analytics, business strategy an
 |---|---|---|
 | **Britannia Industries – Financial Dashboard** | Five-year financial analysis, profitability, liquidity, solvency, balance sheet, cash flow and interactive visualisation. Built with Python, Streamlit, Pandas and Plotly. | [Repository](https://github.com/SamridhiRai12/Britannia_dashboard) · [Live Dashboard](https://britanniadashboard-3amnychma8aokvq2e9uxjb.streamlit.app/) |
 | **boAt – Strategic Analysis & Boat Bot** | Capstone on protecting audio market share and profitability from price erosion and grey-market counterfeits. Explores AI-assisted pricing, counterfeit and category-performance intelligence. | [Repository](https://github.com/SamridhiRai12/boat-strategic-analysis) · [Boat Bot](https://chatgpt.com/g/g-p-6a8d7002bdc4819189d0a662bee8fa77-boat-bot/project) |
-| **Safe Stay Match – AI Accommodation Assistant** | Gemini Gem concept that helps students, parents and working professionals discover accommodation options based on their preferred budget or price range. | [Open Gemini Gem](https://gemini.google.com/gem/1XYN2I5E3tKa7ZMAKeId6UST3YI9v2uTB?usp=sharing) |
+| **Safe Stay Match – AI Accommodation Assistant** | Gemini Gem concept that helps students, parents and working professionals discover accommodation options based on their preferred budget or price range. | [Project README](https://github.com/SamridhiRai12/safe-stay-match) · [Open Gemini Gem](https://gemini.google.com/gem/1XYN2I5E3tKa7ZMAKeId6UST3YI9v2uTB?usp=sharing) |
 | **Banking & Financial Research** | Academic research involving bank performance indicators, financial ratios, green finance and corporate finance topics. | *Academic work* |
 
 ## Areas of Interest
