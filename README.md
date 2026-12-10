@@ -1,101 +1,110 @@
 <div align="center">
 
-# Samridhi Rai
+<img src="https://raw.githubusercontent.com/SamridhiRai12/SamridhiRai12/main/assets/profile-banner.svg" alt="Samridhi Rai — Finance, Business Analytics and Strategy" width="100%"/>
 
-### PGDM · Financial Management
+### PGDM · Financial Management · FIIB, New Delhi
 
-**Finance × Business Analytics × AI**
+**Finance | Business Analytics | Corporate Strategy**
 
-*Turning business data into clear insights and practical decisions.*
+Turning financial and business data into clear insights and practical decisions.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-526B5D?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samridhirai)
-[![GitHub](https://img.shields.io/badge/GitHub-Explore-343A35?style=flat-square&logo=github&logoColor=white)](https://github.com/SamridhiRai12)
-[![Email](https://img.shields.io/badge/Email-Contact-A68B65?style=flat-square&logo=gmail&logoColor=white)](mailto:28-samridhi.rai@fiib.edu.in)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-9B8CE8?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samridhirai)
+[![Email](https://img.shields.io/badge/Email-Contact-45416F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:28-samridhi.rai@fiib.edu.in)
+[![GitHub](https://img.shields.io/badge/GitHub-Projects-25233F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SamridhiRai12)
 
 </div>
 
 ---
 
-## A little about me
+## ✦ About
 
-I am pursuing a **PGDM in Financial Management** at **Fortune Institute of International Business (FIIB), New Delhi**. I enjoy exploring how financial analysis, business research and technology can come together to solve practical problems.
+I am pursuing a **PGDM in Financial Management** at **Fortune Institute of International Business (FIIB), New Delhi**. My interests lie at the intersection of finance, analytics and technology. I enjoy analysing companies, understanding business challenges and presenting findings through structured research and interactive dashboards.
 
-- **Currently learning:** Python, Excel and data visualisation
-- **Interested in:** Financial analysis, corporate finance, banking and credit analysis
-- **Building:** Financial dashboards, company analysis and AI-assisted business projects
+| Currently exploring | Areas of interest |
+|:--|:--|
+| Python · Excel · Data visualisation | Financial analysis · Corporate finance |
+| Financial modelling · Business research | Banking · Credit analysis · Strategy |
 
-## Toolkit
-
-| Finance & business | Data & technology |
-|---|---|
-| Financial statement analysis | Microsoft Excel |
-| Financial ratios & capital structure | Python |
-| Cost of capital & corporate finance | Pandas |
-| Business and industry research | Streamlit · Plotly |
-| Banking & credit analysis | Git · GitHub |
-
-## Selected work
-
-A few projects that reflect my interests across finance, strategy and applied AI.
+## ✦ Featured work
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 01 · Financial analytics
+<h3>01 / Britannia Industries</h3>
 
-**Britannia Industries — Financial Dashboard**
+**Five-Year Financial Dashboard**
 
-A five-year interactive dashboard exploring financial performance, profitability, liquidity, solvency, balance sheet and cash flow.
+An interactive financial analysis of FY2022–FY2026, covering profitability, liquidity, solvency, balance sheet and cash flow.
 
-**Built with**  
+**Stack**  
 Python · Streamlit · Pandas · Plotly
 
-[View repository →](https://github.com/SamridhiRai12/Britannia_dashboard)
-
-[Open live dashboard ↗](https://britanniadashboard-3amnychma8aokvq2e9uxjb.streamlit.app/)
+<a href="https://github.com/SamridhiRai12/Britannia_dashboard"><strong>Explore repository ↗</strong></a><br/>
+<a href="https://britanniadashboard-3amnychma8aokvq2e9uxjb.streamlit.app/">Open live dashboard ↗</a>
 
 </td>
 <td width="50%" valign="top">
 
-### 02 · Business strategy & AI
+<h3>02 / boAt</h3>
 
-**boAt — Strategic Analysis & boAt Bot**
+**Strategic Analysis & boAt Bot**
 
-An academic capstone exploring price erosion, grey-market counterfeits and AI-assisted decision support for the audio category.
+An academic capstone exploring competitive price pressure, grey-market counterfeits and AI-assisted decision support.
 
 **Focus**  
-Research · Competitive analysis · AI-assisted workflows
+Business research · Competitive analysis · AI
 
-[View repository →](https://github.com/SamridhiRai12/boat-strategic-analysis)
-
-[Explore boAt Bot ↗](https://chatgpt.com/g/g-p-6a8d7002bdc4819189d0a662bee8fa77-boat-bot/project)
+<a href="https://github.com/SamridhiRai12/boat-strategic-analysis"><strong>Explore repository ↗</strong></a><br/>
+<a href="https://chatgpt.com/g/g-p-6a8d7002bdc4819189d0a662bee8fa77-boat-bot/project">Explore boAt Bot ↗</a>
 
 </td>
 </tr>
 <tr>
 <td colspan="2" valign="top">
 
-### 03 · Applied AI
+<h3>03 / Safe Stay Match</h3>
 
-**Safe Stay Match — AI Accommodation Assistant**
+**AI Accommodation Assistant**
 
-A Gemini Gem concept that helps students, parents and working professionals explore accommodation options based on their preferred budget or price range.
+A Gemini Gem concept designed to help students, parents and working professionals explore accommodation options based on their preferred budget or price range.
 
-[View project →](https://github.com/SamridhiRai12/safe-stay-match) · [Try the Gemini Gem ↗](https://gemini.google.com/gem/1XYN2I5E3tKa7ZMAKeId6UST3YI9v2uTB?usp=sharing)
+<a href="https://github.com/SamridhiRai12/safe-stay-match"><strong>Project overview ↗</strong></a> · <a href="https://gemini.google.com/gem/1XYN2I5E3tKa7ZMAKeId6UST3YI9v2uTB?usp=sharing">Try the Gemini Gem ↗</a>
 
 </td>
 </tr>
 </table>
 
-## Areas I’m curious about
+## ✦ Skills & tools
 
-Financial modelling & valuation · Equity and credit research · Banking & financial services · Corporate finance · Business analytics · AI applications in finance
+<div align="center">
+
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+</div>
+
+**Finance:** Financial statement analysis · Financial ratios · Capital structure · Cost of capital · Corporate finance research
+
+**Analytics:** Data cleaning · Dashboard development · Visualisation · Business analysis
+
+## ✦ Beyond the numbers
+
+I value continuous learning, collaborative problem-solving and using technology thoughtfully. My goal is to build a strong foundation in financial analysis and translate complex information into decisions that are easy to understand.
 
 ---
 
 <div align="center">
 
-*Learning with curiosity. Analysing with purpose. Building with intent.*
+**Let's connect**
+
+[LinkedIn](https://www.linkedin.com/in/samridhirai) · [Email](mailto:28-samridhi.rai@fiib.edu.in) · [GitHub](https://github.com/SamridhiRai12)
+
+*Curious mind. Analytical approach. Meaningful work.*
 
 </div>
