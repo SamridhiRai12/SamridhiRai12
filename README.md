@@ -63,9 +63,11 @@ A capstone project examining price pressure, counterfeit products, competitive p
 </tr>
 <tr>
 <td colspan="2" valign="top">
-### Safe Stay Match · AI Accommodation Assistant
+<h3>Safe Stay Match · AI Accommodation Assistant</h3>
 
-A Gemini Gem concept that helps students, parents and working professionals explore accommodation options based on budget and preferences.
+An AI-powered accommodation assistant concept that helps students, parents and working professionals explore suitable stay options based on their budget and preferences.
+
+**AI · Gemini Gem · Accommodation Matching**
 
 [View project ↗](https://github.com/SamridhiRai12/safe-stay-match) &nbsp;·&nbsp; [Try the Gemini Gem ↗](https://gemini.google.com/gem/1XYN2I5E3tKa7ZMAKeId6UST3YI9v2uTB?usp=sharing)
 </td>
