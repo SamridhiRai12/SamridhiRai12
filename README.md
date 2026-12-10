@@ -56,6 +56,22 @@ A Gemini Gem concept that helps students, parents and working professionals expl
 </tr>
 </table>
 
+## My approach
+
+I like to move from a business question to an evidence-backed answer. My usual project flow:
+
+| 01 · Understand | 02 · Investigate | 03 · Communicate |
+|:--|:--|:--|
+| Define the business problem | Work with financial and market information | Turn findings into a clear dashboard, analysis or recommendation |
+
+**My point of view:** Good financial analysis should do more than calculate ratios — it should explain what the numbers mean for a business.
+
+## What I'm exploring
+
+- Building stronger skills in **financial modelling and valuation**.
+- Using **Python and dashboards** to make company analysis easier to explore.
+- Connecting **corporate finance, business strategy and data** in practical projects.
+
 ## Finance & analytics toolkit
 
 | Finance | Data & tools |
