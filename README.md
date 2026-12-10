@@ -50,13 +50,10 @@ A business strategy project exploring counterfeit products and competitive prici
 
 🔗 [View project repository](https://github.com/SamridhiRai12/boat-strategic-analysis)
 
-### 3. SME Capital Structure Analysis
-A corporate finance project focused on evaluating an SME's capital structure, debt capacity, financing mix and potential target debt-to-equity position.
-
-### 4. Safe Stay Match
+### 3. Safe Stay Match
 A chatbot concept designed to help students find suitable accommodation options.
 
-### 5. Banking & Financial Research
+### 4. Banking & Financial Research
 Academic work involving bank performance indicators, financial ratios, green finance and corporate finance research.
 
 ---
